@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-google-maps-directions-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Google Maps directions as structured JSON, with the Apify Google Maps Directions API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-google-maps-directions-api",
+      "source": "./apify-google-maps-directions-api",
+      "skills": "./",
+      "description": "Get Google Maps directions as JSON. Address, coordinates, or place ID in; route options with distance, ETA, per-mode durations, turn-by-turn steps, and a maps link out.",
+      "keywords": ["apify", "google-maps", "directions", "routing", "eta", "travel-time", "transit", "json", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
